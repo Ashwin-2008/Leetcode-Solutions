@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0575-distribute-candies) |
+| [0605-can-place-flowers](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [1046-last-stone-weight](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1732-find-the-highest-altitude](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1732-find-the-highest-altitude) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [1833-maximum-ice-cream-bars](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Counting Sort
