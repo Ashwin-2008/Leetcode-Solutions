@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0626-exchange-seats](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0626-exchange-seats) |
 | [1068-product-sales-analysis-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1148-article-views-i) |
+| [1164-product-price-at-a-given-date](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1164-product-price-at-a-given-date) |
 | [1174-immediate-food-delivery-ii](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1174-immediate-food-delivery-ii) |
 | [1193-monthly-transactions-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1193-monthly-transactions-i) |
 | [1211-queries-quality-and-percentage](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1211-queries-quality-and-percentage) |
