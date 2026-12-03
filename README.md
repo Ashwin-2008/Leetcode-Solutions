@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0035-search-insert-position](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0120-triangle](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0120-triangle) |
 | [0238-product-of-array-except-self](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0455-assign-cookies](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0455-assign-cookies) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0222-count-complete-tree-nodes](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [1201-ugly-number-iii](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
