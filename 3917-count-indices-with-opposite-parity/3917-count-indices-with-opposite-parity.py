@@ -1,15 +1,16 @@
-
 class Solution:
     def countOppositeParity(self, nums: list[int]) -> list[int]:
+        even = sum(x % 2 == 0 for x in nums)
+        odd = len(nums) - even
+
         ans = []
 
-        for i in range(len(nums)):
-            s = 0
-
-            for j in range(i + 1, len(nums)):
-                if nums[i] % 2 != nums[j] % 2:
-                    s += 1
-
-            ans.append(s)
+        for x in nums:
+            if x % 2 == 0:
+                even -= 1
+                ans.append(odd)
+            else:
+                odd -= 1
+                ans.append(even)
 
         return ans
