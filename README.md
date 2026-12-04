@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1143-longest-common-subsequence) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0222-count-complete-tree-nodes) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 | [4030-check-ascii-palindromic](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/4030-check-ascii-palindromic) |
 ## Breadth-First Search
 |  |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Pigeonhole Principle
 |  |
 | ------- |
