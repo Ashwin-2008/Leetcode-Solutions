@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
+| [0728-self-dividing-numbers](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1201-ugly-number-iii](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
