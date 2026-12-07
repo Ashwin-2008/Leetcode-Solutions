@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3921-score-validator](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3931-check-adjacent-digit-differences) |
 | [4030-check-ascii-palindromic](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/4030-check-ascii-palindromic) |
 ## Simulation
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3612-process-string-with-special-operations-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3612-process-string-with-special-operations-i) |
+| [3921-score-validator](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3921-score-validator) |
 ## Array
 |  |
 | ------- |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3903-smallest-stable-index-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3917-count-indices-with-opposite-parity](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3917-count-indices-with-opposite-parity) |
+| [3921-score-validator](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3921-score-validator) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Stack
