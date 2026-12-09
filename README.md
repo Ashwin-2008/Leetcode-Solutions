@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1392-longest-happy-prefix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1392-longest-happy-prefix) |
 | [1768-merge-strings-alternately](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1768-merge-strings-alternately) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -347,4 +348,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Rolling Hash
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1392-longest-happy-prefix) |
+## String Matching
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1392-longest-happy-prefix) |
+## Hash Function
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1392-longest-happy-prefix) |
+## Z Algorithm
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1392-longest-happy-prefix) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->
