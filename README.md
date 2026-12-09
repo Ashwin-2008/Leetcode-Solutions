@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0060-permutation-sequence) |
 | [0070-climbing-stairs](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0728-self-dividing-numbers](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -369,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1392-longest-happy-prefix) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
