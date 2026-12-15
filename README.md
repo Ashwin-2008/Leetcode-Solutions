@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1732-find-the-highest-altitude](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1833-maximum-ice-cream-bars](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Heap (Priority Queue)
 |  |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Ordered Set
 |  |
 | ------- |
