@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0120-triangle) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0118-pascals-triangle) |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quickselect
 |  |
