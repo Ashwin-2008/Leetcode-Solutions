@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2899-last-visited-integers](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2899-last-visited-integers) |
 | [3360-stone-removal-game](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3612-process-string-with-special-operations-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3921-score-validator](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3921-score-validator) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2899-last-visited-integers](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/2899-last-visited-integers) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Ashwin-2008/Leetcode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
